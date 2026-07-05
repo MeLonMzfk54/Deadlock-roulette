@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Rajdhani', system-ui, sans-serif;
+  --font-mono: 'Share Tech Mono', monospace;
+  --color-dl-bg: #0a0c10;
+  --color-dl-panel: #12151c;
+  --color-dl-border: #2a3142;
+  --color-dl-weapon: #c9a227;
+  --color-dl-vitality: #3d9b5a;
+  --color-dl-spirit: #7b5cff;
+  --color-dl-accent: #e8dcc4;
+  --color-dl-muted: #6b7289;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-display);
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(123, 92, 255, 0.15), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 50%, rgba(201, 162, 39, 0.08), transparent),
+    var(--color-dl-bg);
+  color: var(--color-dl-accent);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-dl-panel);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-dl-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d4658;
+}
